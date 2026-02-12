@@ -1,0 +1,116 @@
+/* --- Navbar (always dark) uses these root vars --- */
+:root {
+  --nav-bg: #0B0F17;
+  --nav-text: #ffffff;
+  --nav-accent: #7C3AED;
+  --nav-glass: rgba(11,15,23,.7);
+  --maxw: 1180px;
+}
+
+/* Content theme variables are scoped to the #content wrapper */
+#content[data-theme="dark"] {
+  --content-bg: #0B0F17;    /* dark */
+  --content-text: #ffffff;
+  --content-border: rgba(255,255,255,.08);
+}
+
+#content[data-theme="light"] {/* --- Navbar (always dark) uses these root vars --- */
+:root {
+  --nav-bg: #0B0F17;
+  --nav-text: #ffffff;
+  --nav-accent: #7C3AED;
+  --nav-glass: rgba(11,15,23,.7);
+  --maxw: 1180px;
+}
+
+/* Content theme variables are scoped to the #content wrapper */
+#content[data-theme="dark"] {
+  --content-bg: #0B0F17;    
+  --content-text: #ffffff;
+  --content-border: rgba(255,255,255,.08);
+}
+
+#content[data-theme="light"] {
+  --content-bg: #f9fafb;    /* subtle gray-white */
+  --content-text: #111827;  /* slate-900 style text */
+  --content-border: rgba(0,0,0,.1);
+}
+
+/* base */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--nav-bg);   /* navbar background stays dark */
+  color: var(--nav-text);
+  font-family: Inter, system-ui, Segoe UI, Roboto, Arial;
+}
+
+.section { 
+  max-width: var(--maxw); 
+  margin: 0 auto; 
+  padding: 0 20px; 
+}
+
+/* placeholders to see content theme switching */
+.ph {
+  min-height: 55vh;
+  display: grid; 
+  place-items: center;
+  border-top: 1px solid var(--content-border);
+  background: var(--content-bg);
+  color: var(--content-text);
+}
+
+/* optional generic button (content-aware) */
+.btn {
+  display: inline-flex; 
+  align-items: center; 
+  gap: .5rem;
+  padding: .55rem .9rem; 
+  border-radius: 12px; 
+  font-weight: 600;
+  border: 1px solid var(--content-border);
+  color: var(--content-text); 
+  background: transparent;
+  transition: background .2s ease, color .2s ease, border .2s ease;
+}
+.btn:hover { 
+  background: color-mix(in oklab, var(--nav-accent) 15%, transparent); 
+  border-color: var(--nav-accent); 
+  color: var(--nav-accent); 
+}
+
+  --content-bg: #f8fafc;    /* light */
+  --content-text: #0b1220;
+  --content-border: rgba(0,0,0,.08);
+}
+
+/* base */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--nav-bg);   /* page chrome behind navbar remains dark */
+  color: var(--nav-text);
+  font-family: Inter, system-ui, Segoe UI, Roboto, Arial;
+}
+
+.section { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+
+/* placeholders to see content theme switching */
+.ph {
+  min-height: 55vh;
+  display: grid; place-items: center;
+  border-top: 1px solid var(--content-border);
+  background: var(--content-bg);
+  color: var(--content-text);
+}
+
+/* optional generic button (not used in navbar now) */
+.btn {
+  display: inline-flex; align-items: center; gap: .5rem;
+  padding: .55rem .9rem; border-radius: 12px; font-weight: 600;
+  border: 1px solid rgba(255,255,255,.18); color: #fff; background: transparent;
+}
+.btn:hover { background: rgba(255,255,255,.08); }

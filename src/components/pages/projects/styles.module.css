@@ -1,0 +1,123 @@
+.wrap {
+  background: var(--content-bg);
+  color: var(--content-text);
+  padding: 80px 20px;
+  border-top: 1px solid var(--content-border);
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 800;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.sub {
+  margin: 0 0 40px;
+  text-align: center;
+  color: color-mix(in oklab, var(--content-text) 70%, transparent);
+}
+
+/* Grid layout */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+@media (min-width: 700px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1100px) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Glassmorphism card */
+.card {
+  position: relative;
+  border-radius: 18px;
+  padding: 24px 22px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--content-border);
+  backdrop-filter: blur(14px) saturate(180%);
+  box-shadow: 0 8px 30px rgba(0,0,0,.2);
+  transition: transform .3s ease, box-shadow .3s ease;
+  overflow: hidden;
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 16px 40px rgba(0,0,0,.25);
+}
+
+/* Neon glow on hover */
+.glow {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(circle at top left, var(--nav-accent), transparent 60%);
+  opacity: 0;
+  transition: opacity .4s ease;
+  z-index: 0;
+}
+.card:hover .glow { opacity: 0.25; }
+
+/* Text content */
+.title {
+  position: relative;
+  z-index: 1;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.desc {
+  position: relative;
+  z-index: 1;
+  font-size: .95rem;
+  line-height: 1.6;
+  margin-bottom: 14px;
+  color: color-mix(in oklab, var(--content-text) 82%, transparent);
+}
+
+/* Stack tags */
+.stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-bottom: 14px;
+  position: relative;
+  z-index: 1;
+}
+.pill {
+  font-size: .78rem;
+  padding: .3rem .7rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in oklab, var(--content-text) 25%, transparent);
+  background: rgba(255,255,255,.08);
+  color: var(--content-text);
+  backdrop-filter: blur(6px);
+}
+
+/* Links */
+.links {
+  display: flex;
+  gap: 1rem;
+  position: relative;
+  z-index: 1;
+}
+.link {
+  font-weight: 600;
+  color: var(--nav-accent);
+  text-decoration: none;
+}
+.link:hover { text-decoration: underline; }
+
+.linkMuted {
+  color: color-mix(in oklab, var(--content-text) 70%, transparent);
+  text-decoration: none;
+}
+.linkMuted:hover { text-decoration: underline; }
