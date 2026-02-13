@@ -8,15 +8,15 @@ const certifications = [
     issuer: "Udemy",
     year: "2025",
     status: "completed",
-    logo: "public/assets/udemy_logo.png",
-    link: "public/assets/Udemy_React_Course_Certificate.jpg",
+    logo: "/udemy_logo.png",
+    link: "/Udemy_React_Course_Certificate.jpg",
   },
   {
     name: "Zoho Creator Training",
     issuer: "Zoho / Panimalar Engg. College",
     year: "2024",
     status: "completed",
-    logo: "public/assets/zoho-creater.png",
+    logo: "/zoho-creater.png",
     // link: "https://example.com/zoho-certificate",
   },
   {
@@ -24,7 +24,7 @@ const certifications = [
     issuer: "CodeChef",
     year: "2023",
     status: "completed",
-    logo: "public/assets/codeshef.jpg",
+    logo: "/codeshef.jpg",
     link: "public/assets/codechef.jpg",
   },
    {
@@ -32,7 +32,7 @@ const certifications = [
     issuer: "Great Learning",
     year: "2021",
     status: "completed",
-    logo: "public/assets/Great_Learning_Logo.jpg",
+    logo: "/Great_Learning_Logo.jpg",
     link: "https://www.mygreatlearning.com/certificate/FFESGXPZ",
   },
 ];

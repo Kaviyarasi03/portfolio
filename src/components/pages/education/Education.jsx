@@ -15,7 +15,7 @@ const education = [
   degree: "Software Testing & Development Training",
   period: "2024 - 2025",
   gpa: "Certified",
-  logo: "public/assets/QSpiders.png",   // place logo in public/logos/
+  logo: "/QSpiders.png",   // place logo in public/logos/
   details: [
     "Hands-on training in Java, J2EE, MySQL, and Manual Testing.",
     "Exposure to SQL, Web Technologies.",
@@ -28,7 +28,7 @@ const education = [
     degree: "B.E — Computer Science and Engineering",
     period: "2020 – 2024",
     gpa: "9.24 GPA",
-    logo: "public/assets/PEC.png", // put your logo in public/logos/
+    logo: "/PEC.png", // put your logo in public/logos/
     details: [
       "Projects in Machine Learning, Cloud Computing, and Advanced Java.",
       "Hands-on with AWS, Java, DSA, and Computer Networks.",
@@ -41,7 +41,7 @@ const education = [
     location: "Chennai, Tamil Nadu",
     degree: "Higher Secondary Certificate",
     period: "2018 – 2020", 
-    logo: "public/assets/St_Joseph.png", // put school logo here
+    logo: "/St_Joseph.png", // put school logo here
     details: [
       "Focused on core science and mathematics.",
       "Established foundation for engineering studies."
@@ -52,7 +52,7 @@ const education = [
     location: "Chennai, Tamil Nadu",
     degree: "Secondary School Leaving Certificate",
     period: "2008 – 2018",
-    logo: "public/assets/TV_Nagar.png", // put school logo here
+    logo: "/TV_Nagar.png", // put school logo here
     details: ["Developed strong academic base and extracurricular involvement."],
   },
 ];

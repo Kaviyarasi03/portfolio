@@ -97,7 +97,7 @@ export default function Home() {
               <img
                 className={styles.avatar}
                 alt="Kaviyarasi portrait"
-                src="public\assets\kaviya.jpg"
+                src="/kaviya.jpg"
               />
               <span className={styles.statusDot} title="Available" />
               <span className={styles.statusPulse} />
